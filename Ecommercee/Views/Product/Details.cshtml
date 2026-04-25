@@ -1,0 +1,23 @@
+﻿@model Ecommercee.Models.Product
+
+<h1>Product Details</h1>
+<table class="table">
+    <thead>
+        <tr>
+            <th>ProductId</th>
+            <th>ProductName</th>
+            <th>ProductPrice</th>
+            <th>ProductQuantity</th>
+            <th>ProductDescription</th>
+        </tr>
+    </thead>
+    <tbody>
+         <tr>
+            <td>@Model.ProductId</td>
+            <td>@Model.ProductName</td>
+            <td>@Model.ProductPrice</td>
+            <td>@Model.ProductQuantity</td>
+            <td>@Model.ProductDescription</td>
+         </tr>
+    </tbody>
+</table>
